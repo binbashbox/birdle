@@ -65,7 +65,7 @@ class GamePage extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.all(8.0),
       child: Column(
-        spacing: 5.0,
+        spacing: 7.0,
         children: [
           for (var guess in _game.guesses)
             Row(
